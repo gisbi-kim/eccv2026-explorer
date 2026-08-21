@@ -6,7 +6,7 @@ Live site: <https://gisbi-kim.github.io/eccv2026-explorer/>
 
 The interface follows the same compact, Apple Developer Docs-style direction as the CVPR 2026 Paper Explorer, adapted to the fields that ECCV publishes: title, authors, topic, poster session, presentation time, room, poster location, and official paper-page URL.
 
-The paper list supports page sizes of 100, 200, 500, 1,000, 2,000, and 3,000 papers. The selected size is preserved in the page URL.
+The paper list supports page sizes of 100, 200, 500, 1,000, 2,000, and 3,000 papers, with 3,000 as the default. Non-default selections are preserved in the page URL.
 
 ## Data provenance
 
